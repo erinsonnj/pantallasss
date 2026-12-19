@@ -1,0 +1,1429 @@
+{
+ "actualizado": "2026-12-19T22:25:08.995Z",
+ "productos": [
+  {
+   "marca": "Google",
+   "nombre": "Google Pixel 6 pro",
+   "tipo": "Original",
+   "precio": 450000,
+   "precioMax": 450000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Google",
+   "nombre": "Google Pixel 6A",
+   "tipo": "",
+   "precio": 330000,
+   "precioMax": 330000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Google",
+   "nombre": "Google Pixel 7A",
+   "tipo": "",
+   "precio": 450000,
+   "precioMax": 450000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Google",
+   "nombre": "Google Pixel 9 pro",
+   "tipo": "",
+   "precio": 450000,
+   "precioMax": 450000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Honor",
+   "nombre": "Honor Magic 5 lite",
+   "tipo": "",
+   "precio": 180000,
+   "precioMax": 180000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Honor",
+   "nombre": "Honor Magic 5 lite Negro",
+   "tipo": "",
+   "precio": 200000,
+   "precioMax": 200000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Honor",
+   "nombre": "Honor Magic 6 lite Verde",
+   "tipo": "Original",
+   "precio": 250000,
+   "precioMax": 250000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Honor",
+   "nombre": "Honor x8c",
+   "tipo": "",
+   "precio": 200000,
+   "precioMax": 200000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Huawei",
+   "nombre": "Huawei p30",
+   "tipo": "",
+   "precio": 180000,
+   "precioMax": 180000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Huawei",
+   "nombre": "Huawei p30 pro",
+   "tipo": "",
+   "precio": 240000,
+   "precioMax": 240000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Huawei",
+   "nombre": "Huawei P40 LITE",
+   "tipo": "",
+   "precio": 70000,
+   "precioMax": 70000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Infinix",
+   "nombre": "Infinix GT30 pro 5G",
+   "tipo": "",
+   "precio": 270000,
+   "precioMax": 270000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Infinix",
+   "nombre": "Infinix GT30 pro 5G",
+   "tipo": "",
+   "precio": 270000,
+   "precioMax": 270000,
+   "disponibles": 3
+  },
+  {
+   "marca": "Infinix",
+   "nombre": "Infinix hot 40 pro",
+   "tipo": "",
+   "precio": 120000,
+   "precioMax": 120000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Infinix",
+   "nombre": "Infinix hot 40 pro plus",
+   "tipo": "",
+   "precio": 260000,
+   "precioMax": 260000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Infinix",
+   "nombre": "Infinix hot 50 pro plus",
+   "tipo": "",
+   "precio": 290000,
+   "precioMax": 290000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Infinix",
+   "nombre": "Infinix Hot 60 pro plus",
+   "tipo": "",
+   "precio": 260000,
+   "precioMax": 260000,
+   "disponibles": 7
+  },
+  {
+   "marca": "Infinix",
+   "nombre": "Infinix note 40",
+   "tipo": "",
+   "precio": 150000,
+   "precioMax": 150000,
+   "disponibles": 8
+  },
+  {
+   "marca": "Infinix",
+   "nombre": "Infinix note 40 pro 4g",
+   "tipo": "",
+   "precio": 200000,
+   "precioMax": 200000,
+   "disponibles": 7
+  },
+  {
+   "marca": "Infinix",
+   "nombre": "Infinix Note 40 pro 5G",
+   "tipo": "Original",
+   "precio": 200000,
+   "precioMax": 260000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Infinix",
+   "nombre": "Infinix Note 50 pro",
+   "tipo": "",
+   "precio": 270000,
+   "precioMax": 270000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Infinix",
+   "nombre": "Infinix Note 50s Gris",
+   "tipo": "",
+   "precio": 250000,
+   "precioMax": 250000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Infinix",
+   "nombre": "Infinix Note 50s Rojo",
+   "tipo": "",
+   "precio": 250000,
+   "precioMax": 250000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Iphone",
+   "nombre": "Iphone 12 pro max",
+   "tipo": "",
+   "precio": 470000,
+   "precioMax": 470000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Iphone",
+   "nombre": "Iphone 14 pro",
+   "tipo": "",
+   "precio": 490000,
+   "precioMax": 490000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Iphone",
+   "nombre": "Iphone 15 pro",
+   "tipo": "",
+   "precio": 650000,
+   "precioMax": 650000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Iphone",
+   "nombre": "Iphone 15 pro max",
+   "tipo": "",
+   "precio": 750000,
+   "precioMax": 750000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Iphone",
+   "nombre": "Iphone Iphone 12 Negro",
+   "tipo": "",
+   "precio": 230000,
+   "precioMax": 230000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Iphone",
+   "nombre": "Iphone Iphone 13 pro",
+   "tipo": "",
+   "precio": 490000,
+   "precioMax": 490000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Iphone",
+   "nombre": "Iphone Iphone 13 pro max",
+   "tipo": "",
+   "precio": 300000,
+   "precioMax": 300000,
+   "disponibles": 1
+  },
+  {
+   "marca": "LG",
+   "nombre": "LG K22",
+   "tipo": "",
+   "precio": 60000,
+   "precioMax": 60000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Mi",
+   "nombre": "Mi note 10",
+   "tipo": "",
+   "precio": 240000,
+   "precioMax": 240000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Motorola",
+   "nombre": "Motorola E20",
+   "tipo": "Original",
+   "precio": 70000,
+   "precioMax": 70000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Motorola",
+   "nombre": "Motorola edge 40 Rosado",
+   "tipo": "",
+   "precio": 240000,
+   "precioMax": 240000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Motorola",
+   "nombre": "Motorola Edge 50 neo",
+   "tipo": "Original",
+   "precio": 200000,
+   "precioMax": 200000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Motorola",
+   "nombre": "Motorola G04s Sin marco",
+   "tipo": "Original",
+   "precio": 80000,
+   "precioMax": 80000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Motorola",
+   "nombre": "Motorola G14",
+   "tipo": "Original",
+   "precio": 100000,
+   "precioMax": 100000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Motorola",
+   "nombre": "Motorola G31",
+   "tipo": "Original",
+   "precio": 100000,
+   "precioMax": 100000,
+   "disponibles": 5
+  },
+  {
+   "marca": "Motorola",
+   "nombre": "Motorola G41",
+   "tipo": "",
+   "precio": 130000,
+   "precioMax": 130000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Motorola",
+   "nombre": "Motorola G52",
+   "tipo": "Original",
+   "precio": 150000,
+   "precioMax": 150000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Motorola",
+   "nombre": "Motorola G60",
+   "tipo": "Original",
+   "precio": 80000,
+   "precioMax": 80000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Motorola",
+   "nombre": "Motorola G72 / G52",
+   "tipo": "",
+   "precio": 140000,
+   "precioMax": 140000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Motorola",
+   "nombre": "Motorola G72 Con marco",
+   "tipo": "Original",
+   "precio": 170000,
+   "precioMax": 170000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Motorola",
+   "nombre": "Motorola G75",
+   "tipo": "Original",
+   "precio": 130000,
+   "precioMax": 130000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Motorola",
+   "nombre": "Motorola G84",
+   "tipo": "",
+   "precio": 150000,
+   "precioMax": 200000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Motorola",
+   "nombre": "Motorola G84 Con marco",
+   "tipo": "Original",
+   "precio": 180000,
+   "precioMax": 180000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Motorola",
+   "nombre": "Motorola Razr 40 Negro",
+   "tipo": "Original",
+   "precio": 700000,
+   "precioMax": 700000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Motorola",
+   "nombre": "Motorola Razr 40 sub",
+   "tipo": "",
+   "precio": 150000,
+   "precioMax": 150000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Motorola",
+   "nombre": "Motorola Razr 50 naranja",
+   "tipo": "",
+   "precio": 780000,
+   "precioMax": 780000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Motorola",
+   "nombre": "Motorola Razr 50 ultra azul oscuro",
+   "tipo": "Original",
+   "precio": 700000,
+   "precioMax": 700000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Motorola",
+   "nombre": "Motorola Razr 50 ultra sub",
+   "tipo": "",
+   "precio": 230000,
+   "precioMax": 230000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Motorola",
+   "nombre": "Motorola Razr 60 Azul",
+   "tipo": "Original",
+   "precio": 780000,
+   "precioMax": 780000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Motorola",
+   "nombre": "Motorola Razr 70 inner negra",
+   "tipo": "",
+   "precio": 1050000,
+   "precioMax": 1050000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Oppo",
+   "nombre": "Oppo A5 pro Negro",
+   "tipo": "",
+   "precio": 170000,
+   "precioMax": 170000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Oppo",
+   "nombre": "Oppo A57 Negro",
+   "tipo": "",
+   "precio": 70000,
+   "precioMax": 70000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Oppo",
+   "nombre": "Oppo Oppo A20/ A40/ A60 Negro",
+   "tipo": "",
+   "precio": 100000,
+   "precioMax": 100000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Oppo",
+   "nombre": "Oppo Oppo A54 Negro",
+   "tipo": "",
+   "precio": 70000,
+   "precioMax": 70000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Oppo",
+   "nombre": "Oppo Reno 13 f gris oscuro",
+   "tipo": "",
+   "precio": 220000,
+   "precioMax": 220000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Oppo",
+   "nombre": "Oppo Reno 13 Negro",
+   "tipo": "",
+   "precio": 240000,
+   "precioMax": 240000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Oppo",
+   "nombre": "Oppo Reno 13 Plateado",
+   "tipo": "",
+   "precio": 240000,
+   "precioMax": 240000,
+   "disponibles": 3
+  },
+  {
+   "marca": "Oppo",
+   "nombre": "Oppo reno 14 5g",
+   "tipo": "",
+   "precio": 290000,
+   "precioMax": 290000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Realme",
+   "nombre": "Realme Note 50 Negro",
+   "tipo": "",
+   "precio": 100000,
+   "precioMax": 100000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Redmi",
+   "nombre": "Redmi 15c",
+   "tipo": "",
+   "precio": 120000,
+   "precioMax": 120000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Redmi",
+   "nombre": "Redmi Note 13",
+   "tipo": "",
+   "precio": 140000,
+   "precioMax": 200000,
+   "disponibles": 3
+  },
+  {
+   "marca": "Redmi",
+   "nombre": "Redmi Note 13 pro Negro",
+   "tipo": "",
+   "precio": 120000,
+   "precioMax": 230000,
+   "disponibles": 4
+  },
+  {
+   "marca": "Redmi",
+   "nombre": "Redmi Note 13 pro plus",
+   "tipo": "",
+   "precio": 300000,
+   "precioMax": 300000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Redmi",
+   "nombre": "Redmi Note 13 pro verde",
+   "tipo": "",
+   "precio": 230000,
+   "precioMax": 230000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Redmi",
+   "nombre": "Redmi Note 14 pro Negro",
+   "tipo": "",
+   "precio": 280000,
+   "precioMax": 280000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Redmi",
+   "nombre": "Redmi Note 14 pro plus",
+   "tipo": "",
+   "precio": 350000,
+   "precioMax": 350000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Redmi",
+   "nombre": "Redmi Note 14 pro plus Negro",
+   "tipo": "",
+   "precio": 350000,
+   "precioMax": 350000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A02s",
+   "tipo": "Original",
+   "precio": 60000,
+   "precioMax": 60000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A10s",
+   "tipo": "",
+   "precio": 60000,
+   "precioMax": 60000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A12 Negro",
+   "tipo": "",
+   "precio": 100000,
+   "precioMax": 100000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A16",
+   "tipo": "Original",
+   "precio": 190000,
+   "precioMax": 190000,
+   "disponibles": 3
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A20",
+   "tipo": "Original",
+   "precio": 80000,
+   "precioMax": 80000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A22 4G Con marco",
+   "tipo": "Original",
+   "precio": 100000,
+   "precioMax": 100000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A22 4G Sin marco",
+   "tipo": "Original",
+   "precio": 90000,
+   "precioMax": 90000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A25",
+   "tipo": "Original",
+   "precio": 250000,
+   "precioMax": 250000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A26 Negro",
+   "tipo": "",
+   "precio": 270000,
+   "precioMax": 270000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A27 negra",
+   "tipo": "",
+   "precio": 270000,
+   "precioMax": 270000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A31",
+   "tipo": "Original",
+   "precio": 120000,
+   "precioMax": 120000,
+   "disponibles": 3
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A33 4G Sin marco",
+   "tipo": "Original",
+   "precio": 180000,
+   "precioMax": 180000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A34 Negro",
+   "tipo": "Original",
+   "precio": 270000,
+   "precioMax": 270000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A35 Azul oscuro",
+   "tipo": "Original",
+   "precio": 290000,
+   "precioMax": 290000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A36 Negro",
+   "tipo": "Original",
+   "precio": 290000,
+   "precioMax": 290000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A37 negra",
+   "tipo": "",
+   "precio": 350000,
+   "precioMax": 350000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A50",
+   "tipo": "Original",
+   "precio": 120000,
+   "precioMax": 120000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A51",
+   "tipo": "",
+   "precio": 140000,
+   "precioMax": 140000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A52 con marco",
+   "tipo": "Original",
+   "precio": 170000,
+   "precioMax": 170000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A52 Sin marco",
+   "tipo": "Original",
+   "precio": 150000,
+   "precioMax": 150000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung a54 negro",
+   "tipo": "Original",
+   "precio": 280000,
+   "precioMax": 280000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A54 Plateado",
+   "tipo": "Original",
+   "precio": 270000,
+   "precioMax": 270000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A55 Azul oscuro",
+   "tipo": "Original",
+   "precio": 290000,
+   "precioMax": 290000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A56 negra",
+   "tipo": "",
+   "precio": 320000,
+   "precioMax": 320000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A57 gris",
+   "tipo": "",
+   "precio": 380000,
+   "precioMax": 380000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung A71",
+   "tipo": "",
+   "precio": 160000,
+   "precioMax": 160000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung Fold 5 sub",
+   "tipo": "",
+   "precio": 360000,
+   "precioMax": 360000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung G04s Con marco",
+   "tipo": "Original",
+   "precio": 80000,
+   "precioMax": 80000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung M12",
+   "tipo": "Original",
+   "precio": 80000,
+   "precioMax": 80000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung Note 20 Bronce",
+   "tipo": "",
+   "precio": 250000,
+   "precioMax": 250000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung Note 20 ultra Plateado",
+   "tipo": "Original",
+   "precio": 580000,
+   "precioMax": 580000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung Note 9 azul",
+   "tipo": "",
+   "precio": 280000,
+   "precioMax": 280000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung Note 9 Negro",
+   "tipo": "",
+   "precio": 280000,
+   "precioMax": 280000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung S20 fe Lila",
+   "tipo": "Original",
+   "precio": 290000,
+   "precioMax": 290000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung S20 fe plateado",
+   "tipo": "",
+   "precio": 280000,
+   "precioMax": 280000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung S20 fe verde",
+   "tipo": "Original",
+   "precio": 290000,
+   "precioMax": 290000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung S20 Gris Fantasma",
+   "tipo": "",
+   "precio": 180000,
+   "precioMax": 180000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung s21 fe negro",
+   "tipo": "",
+   "precio": 290000,
+   "precioMax": 290000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung S21 plus Negro",
+   "tipo": "Original",
+   "precio": 340000,
+   "precioMax": 340000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung s21 ultra negro",
+   "tipo": "",
+   "precio": 530000,
+   "precioMax": 530000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung S21 ultra Plateado",
+   "tipo": "Original",
+   "precio": 530000,
+   "precioMax": 530000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung S22 ULTRA NEGRA",
+   "tipo": "",
+   "precio": 590000,
+   "precioMax": 590000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung S22 ultra Negro",
+   "tipo": "Original",
+   "precio": 600000,
+   "precioMax": 600000,
+   "disponibles": 3
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung S23 ultra lila",
+   "tipo": "Original",
+   "precio": 690000,
+   "precioMax": 690000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung s23 ultra negro",
+   "tipo": "",
+   "precio": 690000,
+   "precioMax": 690000,
+   "disponibles": 4
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung S24 Dorado",
+   "tipo": "",
+   "precio": 460000,
+   "precioMax": 460000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung S24 fe Negro",
+   "tipo": "Original",
+   "precio": 290000,
+   "precioMax": 290000,
+   "disponibles": 3
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung S24 Negro",
+   "tipo": "Original",
+   "precio": 0,
+   "precioMax": 0,
+   "disponibles": 2
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung S24 ultra Gris oscuro",
+   "tipo": "Original",
+   "precio": 660000,
+   "precioMax": 660000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung s24fe",
+   "tipo": "",
+   "precio": 290000,
+   "precioMax": 290000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung S25 fe Gris",
+   "tipo": "Original",
+   "precio": 390000,
+   "precioMax": 390000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung S25 plus plateado",
+   "tipo": "Original",
+   "precio": 470000,
+   "precioMax": 470000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung S25 ultra Gris",
+   "tipo": "",
+   "precio": 720000,
+   "precioMax": 720000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung S25 ultra Gris claro",
+   "tipo": "Original",
+   "precio": 720000,
+   "precioMax": 720000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung S26 ultra azul oscuro",
+   "tipo": "Original",
+   "precio": 850000,
+   "precioMax": 850000,
+   "disponibles": 3
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung S8 Negro",
+   "tipo": "Original",
+   "precio": 120000,
+   "precioMax": 120000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung S9 Negro",
+   "tipo": "",
+   "precio": 130000,
+   "precioMax": 130000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung Samsung A55 Azul oscuro",
+   "tipo": "",
+   "precio": 290000,
+   "precioMax": 290000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung Samsung Note 20 ultra Bronce",
+   "tipo": "Original",
+   "precio": 580000,
+   "precioMax": 580000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung Samsung Note 20 ultra plateado",
+   "tipo": "",
+   "precio": 580000,
+   "precioMax": 580000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung Samsung S23 Lila Morado",
+   "tipo": "",
+   "precio": 420000,
+   "precioMax": 420000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung Samsung S25 plus Gris",
+   "tipo": "Original",
+   "precio": 470000,
+   "precioMax": 470000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung Samsung ZFlip 5 Sub Negro",
+   "tipo": "Original",
+   "precio": 180000,
+   "precioMax": 180000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung z flip 3 negro",
+   "tipo": "",
+   "precio": 500000,
+   "precioMax": 500000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung Z flip 5 negro",
+   "tipo": "",
+   "precio": 650000,
+   "precioMax": 650000,
+   "disponibles": 3
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung Z fold 5 negra",
+   "tipo": "",
+   "precio": 1050000,
+   "precioMax": 1050000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung Zflip 4 Azul",
+   "tipo": "Original",
+   "precio": 700000,
+   "precioMax": 700000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung Zflip 4 dorada",
+   "tipo": "",
+   "precio": 520000,
+   "precioMax": 520000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung zflip 4 negro",
+   "tipo": "",
+   "precio": 520000,
+   "precioMax": 520000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung Zflip 5 plateado",
+   "tipo": "",
+   "precio": 690000,
+   "precioMax": 690000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung Zflip 5 rosado",
+   "tipo": "Original",
+   "precio": 650000,
+   "precioMax": 650000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung Zflip 6 Azul",
+   "tipo": "",
+   "precio": 520000,
+   "precioMax": 520000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung Zflip 6 gris",
+   "tipo": "Original",
+   "precio": 700000,
+   "precioMax": 700000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung zflip 7 azul",
+   "tipo": "",
+   "precio": 800000,
+   "precioMax": 800000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung Zfold 3 Sub",
+   "tipo": "",
+   "precio": 430000,
+   "precioMax": 430000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Samsung",
+   "nombre": "Samsung Zfold 5 Sub",
+   "tipo": "",
+   "precio": 360000,
+   "precioMax": 360000,
+   "disponibles": 2
+  },
+  {
+   "marca": "TCL",
+   "nombre": "TCL 30 plus Negro",
+   "tipo": "",
+   "precio": 80000,
+   "precioMax": 80000,
+   "disponibles": 1
+  },
+  {
+   "marca": "TCL",
+   "nombre": "TCL 40 Next paper",
+   "tipo": "",
+   "precio": 100000,
+   "precioMax": 100000,
+   "disponibles": 4
+  },
+  {
+   "marca": "TCL",
+   "nombre": "TCL 40 Next paper Negro",
+   "tipo": "",
+   "precio": 100000,
+   "precioMax": 100000,
+   "disponibles": 2
+  },
+  {
+   "marca": "TCL",
+   "nombre": "TCL 505 Negro",
+   "tipo": "",
+   "precio": 100000,
+   "precioMax": 100000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Tecno",
+   "nombre": "Tecno Camon 20 Pro",
+   "tipo": "",
+   "precio": 130000,
+   "precioMax": 130000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Tecno",
+   "nombre": "Tecno Camon 30s pro",
+   "tipo": "",
+   "precio": 260000,
+   "precioMax": 260000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Tecno",
+   "nombre": "Tecno Camon 40",
+   "tipo": "",
+   "precio": 270000,
+   "precioMax": 270000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Tecno",
+   "nombre": "Tecno Camon 40 Pro 5G",
+   "tipo": "",
+   "precio": 260000,
+   "precioMax": 300000,
+   "disponibles": 7
+  },
+  {
+   "marca": "Tecno",
+   "nombre": "Tecno pova 7",
+   "tipo": "",
+   "precio": 240000,
+   "precioMax": 240000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Tecno",
+   "nombre": "Tecno Spark 20",
+   "tipo": "",
+   "precio": 70000,
+   "precioMax": 80000,
+   "disponibles": 7
+  },
+  {
+   "marca": "Tecno",
+   "nombre": "Tecno Spark 20 pro plus",
+   "tipo": "",
+   "precio": 200000,
+   "precioMax": 200000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Tecno",
+   "nombre": "Tecno Spark 40 pro plus gris",
+   "tipo": "",
+   "precio": 170000,
+   "precioMax": 170000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Tecno",
+   "nombre": "Tecno Spark 40 pro plus Plateado",
+   "tipo": "",
+   "precio": 170000,
+   "precioMax": 170000,
+   "disponibles": 2
+  },
+  {
+   "marca": "Tecno",
+   "nombre": "Tecno Spark go 1",
+   "tipo": "",
+   "precio": 70000,
+   "precioMax": 70000,
+   "disponibles": 3
+  },
+  {
+   "marca": "Tecno",
+   "nombre": "Tecno Spark go 2",
+   "tipo": "",
+   "precio": 70000,
+   "precioMax": 70000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Tecno",
+   "nombre": "Tecno Spark go 2024",
+   "tipo": "",
+   "precio": 70000,
+   "precioMax": 70000,
+   "disponibles": 6
+  },
+  {
+   "marca": "Vivo",
+   "nombre": "Vivo 50 lite",
+   "tipo": "",
+   "precio": 230000,
+   "precioMax": 230000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Vivo",
+   "nombre": "Vivo v30 se",
+   "tipo": "",
+   "precio": 220000,
+   "precioMax": 220000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Vivo",
+   "nombre": "Vivo Y16 Sin marco",
+   "tipo": "Original",
+   "precio": 70000,
+   "precioMax": 70000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Vivo",
+   "nombre": "Vivo Y20",
+   "tipo": "Original",
+   "precio": 70000,
+   "precioMax": 70000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Vivo",
+   "nombre": "Vivo Y21s",
+   "tipo": "Original",
+   "precio": 80000,
+   "precioMax": 80000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Xiaomi",
+   "nombre": "Xiaomi Mi 11 lite",
+   "tipo": "",
+   "precio": 160000,
+   "precioMax": 160000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Xiaomi",
+   "nombre": "Xiaomi Mi 11 lite NE",
+   "tipo": "",
+   "precio": 160000,
+   "precioMax": 160000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Xiaomi",
+   "nombre": "Xiaomi Mi 11T Negro",
+   "tipo": "",
+   "precio": 140000,
+   "precioMax": 140000,
+   "disponibles": 3
+  },
+  {
+   "marca": "Xiaomi",
+   "nombre": "Xiaomi Mi 12 lite",
+   "tipo": "",
+   "precio": 180000,
+   "precioMax": 180000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Xiaomi",
+   "nombre": "Xiaomi mi note 10 lite morado",
+   "tipo": "",
+   "precio": 140000,
+   "precioMax": 140000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Xiaomi",
+   "nombre": "Xiaomi Note 10 pro",
+   "tipo": "",
+   "precio": 120000,
+   "precioMax": 120000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Xiaomi",
+   "nombre": "Xiaomi Note 10 pro Negro",
+   "tipo": "",
+   "precio": 120000,
+   "precioMax": 120000,
+   "disponibles": 5
+  },
+  {
+   "marca": "Xiaomi",
+   "nombre": "Xiaomi Note 10s",
+   "tipo": "",
+   "precio": 180000,
+   "precioMax": 180000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Xiaomi",
+   "nombre": "Xiaomi Poco x4 pro sin marco",
+   "tipo": "",
+   "precio": 200000,
+   "precioMax": 200000,
+   "disponibles": 1
+  },
+  {
+   "marca": "Xiaomi",
+   "nombre": "Xiaomi Xiaomi Poco x5 pro 5G",
+   "tipo": "",
+   "precio": 200000,
+   "precioMax": 200000,
+   "disponibles": 1
+  },
+  {
+   "marca": "ZTE",
+   "nombre": "ZTE A55",
+   "tipo": "",
+   "precio": 80000,
+   "precioMax": 80000,
+   "disponibles": 1
+  }
+ ]
+}

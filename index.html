@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bot de pantallas</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+  /* Layout: una sola pantalla de chat, columna centrada de 720px, cabecera arriba y campo de texto fijo abajo. */
+  :root {
+    --bg: #f6f5ef;
+    --surface: #ffffff;
+    --ink: #1b1d17;
+    --muted: #666a5c;
+    --line: #dedfd3;
+    --accent: #f2b705;
+    --accent-ink: #1b1d17;
+    --bot: #ecebe0;
+    --user: #1b1d17;
+    --user-ink: #f6f5ef;
+    --ok: #2e7d4f;
+    --warn: #b4691a;
+    --display: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --text: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14150f;
+      --surface: #1d1f17;
+      --ink: #efeee4;
+      --muted: #9a9e8c;
+      --line: #30322653;
+      --bot: #23251c;
+      --user: #f2b705;
+      --user-ink: #14150f;
+      --ok: #6fcf97;
+      --warn: #e0a45a;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #14150f;
+    --surface: #1d1f17;
+    --ink: #efeee4;
+    --muted: #9a9e8c;
+    --line: #30322653;
+    --bot: #23251c;
+    --user: #f2b705;
+    --user-ink: #14150f;
+    --ok: #6fcf97;
+    --warn: #e0a45a;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--text);
+    font-size: 15px;
+    line-height: 1.45;
+    padding-block: 12px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  .app {
+    max-width: 720px;
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-height: 0;
+  }
+
+  header { display: flex; align-items: center; gap: 12px; }
+  .cell {
+    position: relative;
+    width: 34px; height: 18px;
+    border: 2px solid var(--ink);
+    border-radius: 5px;
+    flex: none;
+  }
+  .cell::before {
+    content: ""; position: absolute; inset: 2px; right: 9px;
+    background: var(--accent); border-radius: 2px;
+  }
+  .cell::after {
+    content: ""; position: absolute; right: -6px; top: 4px;
+    width: 3px; height: 6px; background: var(--ink); border-radius: 0 2px 2px 0;
+  }
+  h1 {
+    margin: 0;
+    font-family: var(--display);
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  .sub { margin: 0; color: var(--muted); font-size: .8125rem; }
+
+  .notice {
+    margin: 0;
+    padding: 8px 12px;
+    border: 1px dashed var(--muted);
+    border-radius: 8px;
+    color: var(--muted);
+    font-size: .8125rem;
+  }
+  .notice strong { color: var(--ink); font-weight: 600; }
+
+  .log {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 4px 0;
+  }
+  .msg { max-width: 88%; padding: 10px 14px; border-radius: 14px; min-width: 0; overflow-wrap: anywhere; }
+  .msg p { margin: 0; }
+  .msg.bot { align-self: flex-start; background: var(--bot); border-bottom-left-radius: 4px; width: min(88%, 440px); }
+  .msg.user { align-self: flex-end; background: var(--user); color: var(--user-ink); border-bottom-right-radius: 4px; }
+  .msg.bot.plain { width: auto; }
+
+  .items { margin-top: 6px; }
+  .more { margin: 6px 0 0; color: var(--muted); font-size: .8125rem; }
+  .item {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 12px;
+    row-gap: 2px;
+    padding: 9px 0;
+    border-top: 1px solid var(--line);
+  }
+  .item:first-child { border-top: 0; }
+  .name { font-weight: 600; }
+  .meta { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; color: var(--muted); font-size: .8125rem; }
+  .price {
+    grid-column: 2; grid-row: 1 / span 2; align-self: center;
+    font-family: var(--display); font-weight: 700; font-size: 1.125rem;
+    font-variant-numeric: tabular-nums; white-space: nowrap;
+  }
+  .tag {
+    padding: 0 7px; border-radius: 999px; border: 1px solid var(--line);
+    font-size: .75rem; color: var(--ink);
+  }
+  .tag.orig { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 22%, transparent); }
+  .stock { display: inline-flex; align-items: center; gap: 5px; }
+  .stock::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--ok); }
+  .stock.out { color: var(--warn); }
+  .stock.out::before { background: var(--warn); }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    font: inherit; font-size: .8125rem;
+    padding: 6px 12px; border-radius: 999px;
+    border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+    cursor: pointer;
+  }
+  .chip:hover { border-color: var(--accent); }
+
+  form { display: flex; gap: 8px; }
+  input[type="text"] {
+    flex: 1; min-width: 0;
+    font: inherit;
+    padding: 12px 14px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--surface);
+    color: var(--ink);
+  }
+  button.send {
+    font: inherit; font-weight: 600;
+    padding: 0 18px;
+    border: 0; border-radius: 12px;
+    background: var(--accent); color: var(--accent-ink);
+    cursor: pointer;
+  }
+  button.send:hover { filter: brightness(.95); }
+  input:focus-visible, button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  @media (prefers-reduced-motion: no-preference) {
+    .msg { animation: in .18s ease-out; }
+    @keyframes in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+  }
+</style>
+
+</head>
+<body>
+<div class="app">
+  <header>
+    <span class="cell" aria-hidden="true"></span>
+    <div>
+      <h1>Bot de pantallas</h1>
+      <p class="sub">Escribe el modelo o un precio y te digo qué hay.</p>
+      <p class="sub" id="estado">Cargando lista…</p>
+    </div>
+  </header>
+
+  <div class="log" id="log" role="log" aria-live="polite"></div>
+
+  <div class="chips" id="chips"></div>
+
+  <form id="form" autocomplete="off">
+    <label for="q" hidden>Pregunta</label>
+    <input type="text" id="q" placeholder="Ej: samsung a54" enterkeyhint="send">
+    <button class="send" type="submit">Enviar</button>
+  </form>
+</div>
+
+<script>
+  const $ = (id) => document.getElementById(id);
+  const log = $("log");
+  let DATA = [];
+  let exactKey = "";
+
+  const money = (n) => "$" + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+  const plain = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  const ALIAS = { iphone: "apple", redmi: "xiaomi", mi: "xiaomi" };
+
+  const STOP = new Set(("pantalla pantallas display modulo bateria baterias para de del hay alguna algun a que tiene tienen tienes cuanto cuesta vale valor precio " +
+    "la el los las un una con en celular telefono movil si me y o quiero busco necesito por pesos cop menos hasta maximo max " +
+    "mas desde minimo min mayor debajo encima no bajo cual cuales seria es son esta estan dame muestrame algo al mi se le lo " +
+    "ver hola buenas buenos dias tardes gracias ok favor modelo marca generica genericas generico alterna alternas compatible compatibles").split(" "));
+
+  function parse(raw) {
+    let s = plain(raw);
+    let price = null;
+    let m = s.match(/(\d+(?:[.,]\d+)?)\s*(mil|k|lucas?)\b/);
+    let value = null;
+    if (m) value = Math.round(parseFloat(m[1].replace(",", ".")) * 1000);
+    if (!m) {
+      m = s.match(/\b(\d{1,3}(?:[.,]\d{3})+)\b/);
+      if (m) value = parseInt(m[1].replace(/[.,]/g, ""), 10);
+    }
+    if (!m) {
+      m = s.match(/\b(\d{5,7})\b/);
+      if (m) value = parseInt(m[1], 10);
+    }
+    if (m && value) {
+      const before = s.slice(Math.max(0, m.index - 20), m.index);
+      let mode = "at";
+      if (/(menos|hasta|maximo|max|debajo|bajo|<)[a-z\s]*$/.test(before)) mode = "max";
+      else if (/(mas de|desde|minimo|min|mayor|encima|>)[a-z\s]*$/.test(before)) mode = "min";
+      price = { value, mode };
+      s = s.slice(0, m.index) + " " + s.slice(m.index + m[0].length);
+    }
+    let original = false;
+    if (/\boriginal(es)?\b/.test(s)) { original = true; s = s.replace(/\boriginal(es)?\b/g, " "); }
+    s = s.replace(/[^a-z0-9\s]/g, " ").replace(/\b([a-z])\s+(\d{1,3})\b/g, "$1$2");
+    const tokens = s.split(/\s+/).filter((t) => t && !STOP.has(t));
+    return { tokens, price, original };
+  }
+
+  function matches(row, tokens) {
+    const hay = plain(row.marca + " " + row.nombre + " " + (ALIAS[plain(row.marca)] || ""));
+    const compact = hay.replace(/\s/g, "");
+    return tokens.every((t) => hay.includes(t) || compact.includes(t));
+  }
+
+  const exactRank = (r) => {
+    if (!exactKey) return 1;
+    const nm = plain(r.nombre).replace(/\s/g, "");
+    const br = plain(r.marca).replace(/\s/g, "");
+    return (nm.startsWith(br) ? nm.slice(br.length) : nm) === exactKey ? 0 : 1;
+  };
+  const byPrice = (a, b) => exactRank(a) - exactRank(b) || (a.precio || 1e12) - (b.precio || 1e12);
+  const plural = (n, one, many) => (n === 1 ? one : many);
+  const hasPrice = (r) => r.precio > 0;
+
+  function answer(raw) {
+    const res = solve(raw, false);
+    if (!res.rows && parse(raw).original) {
+      const alt = solve(raw, true);
+      if (alt.rows) return { text: "No tengo originales con esa búsqueda, pero hay estas:", rows: alt.rows };
+    }
+    return res;
+  }
+
+  function solve(raw, ignoreOriginal) {
+    const parsed = parse(raw);
+    const { tokens, price } = parsed;
+    const original = parsed.original && !ignoreOriginal;
+    const brands = [...new Set(DATA.map((r) => plain(r.marca)))];
+    exactKey = tokens.filter((t) => !brands.includes(t)).join("");
+    let rows = DATA.filter((r) => matches(r, tokens) && (!original || r.tipo === "Original"));
+    const suffix = original ? " originales" : "";
+
+    if (!tokens.length && !price && !original) {
+      return { text: "Dime un modelo, por ejemplo “samsung a54”, o un precio, por ejemplo “hay alguna a 200 mil”." };
+    }
+
+    if (!price) {
+      if (rows.length) {
+        rows.sort(byPrice);
+        return { text: "Encontré " + rows.length + " " + plural(rows.length, "pantalla", "pantallas") + suffix + ":", rows };
+      }
+      return notFound(tokens);
+    }
+
+    rows = rows.filter(hasPrice);
+    const v = price.value;
+    const near = (list) =>
+      list.slice().sort((a, b) => Math.min(Math.abs(a.precio - v), Math.abs(a.precioMax - v)) - Math.min(Math.abs(b.precio - v), Math.abs(b.precioMax - v))).slice(0, 3);
+
+    if (price.mode === "max") {
+      const hit = rows.filter((r) => r.precio <= v).sort(byPrice);
+      if (hit.length) return { text: "Sí, hay " + hit.length + " por " + money(v) + " o menos:", rows: hit };
+      if (rows.length) {
+        rows.sort(byPrice);
+        return { text: "Por " + money(v) + " o menos no hay. La más barata es " + money(rows[0].precio) + ":", rows: rows.slice(0, 3) };
+      }
+      return tokens.length ? notFound(tokens) : { text: "No tengo nada por " + money(v) + " o menos." };
+    }
+    if (price.mode === "min") {
+      const hit = rows.filter((r) => r.precioMax >= v).sort(byPrice);
+      if (hit.length) return { text: "Estas cuestan " + money(v) + " o más:", rows: hit };
+      return tokens.length && !rows.length ? notFound(tokens) : { text: "No tengo nada de " + money(v) + " para arriba con eso." };
+    }
+    const exact = rows.filter((r) => r.precio <= v && v <= r.precioMax).sort(byPrice);
+    if (exact.length) return { text: "Sí, hay a " + money(v) + ":", rows: exact };
+    if (rows.length) return { text: "A " + money(v) + " justo no hay. Las más cercanas:", rows: near(rows) };
+    if (tokens.length) return notFound(tokens);
+    return { text: "A " + money(v) + " justo no hay. Las más cercanas:", rows: near(DATA.filter(hasPrice)) };
+  }
+
+  function notFound(tokens) {
+    const brands = [...new Set(DATA.map((r) => r.marca))];
+    const brand = brands.find((b) => tokens.some((t) => plain(b).includes(t)));
+    if (brand) {
+      const names = [...new Set(DATA.filter((r) => r.marca === brand).map((r) => r.nombre))].sort();
+      const extra = names.length > 8 ? " y " + (names.length - 8) + " más" : "";
+      return { text: "No encontré ese modelo. De " + brand + " tengo, por ejemplo: " + names.slice(0, 8).join(", ") + extra + "." };
+    }
+    return { text: "No encontré esa pantalla en la lista. Prueba con la marca y el modelo, por ejemplo “samsung a54”." };
+  }
+
+  function addUser(text) {
+    const d = document.createElement("div");
+    d.className = "msg user";
+    d.textContent = text;
+    log.appendChild(d);
+  }
+
+  function addBot(res) {
+    const d = document.createElement("div");
+    d.className = "msg bot" + (res.rows ? "" : " plain");
+    const p = document.createElement("p");
+    p.textContent = res.text;
+    d.appendChild(p);
+    if (res.rows) {
+      const box = document.createElement("div");
+      box.className = "items";
+      res.rows.slice(0, 12).forEach((r) => box.appendChild(item(r)));
+      if (res.rows.length > 12) {
+        const more = document.createElement("p");
+        more.className = "more";
+        more.textContent = "Mostrando 12 de " + res.rows.length + ". Escribe el modelo para afinar.";
+        box.appendChild(more);
+      }
+      d.appendChild(box);
+    }
+    log.appendChild(d);
+  }
+
+  function item(r) {
+    const el = document.createElement("div");
+    el.className = "item";
+    const name = document.createElement("div");
+    name.className = "name";
+    name.textContent = r.nombre;
+    const price = document.createElement("div");
+    price.className = "price";
+    price.textContent = !hasPrice(r) ? "Sin precio" : r.precioMax > r.precio ? money(r.precio) + " – " + money(r.precioMax) : money(r.precio);
+    const meta = document.createElement("div");
+    meta.className = "meta";
+    if (r.tipo === "Original") {
+      const tag = document.createElement("span");
+      tag.className = "tag orig";
+      tag.textContent = "Original";
+      meta.appendChild(tag);
+    }
+    const stock = document.createElement("span");
+    stock.className = "stock";
+    stock.textContent = "Hay " + r.disponibles;
+    meta.appendChild(stock);
+    el.append(name, price, meta);
+    return el;
+  }
+
+  function ask(text) {
+    const t = text.trim();
+    if (!t) return;
+    addUser(t);
+    addBot(answer(t));
+    log.scrollTop = log.scrollHeight;
+  }
+
+  $("form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const q = $("q");
+    ask(q.value);
+    q.value = "";
+    q.focus();
+  });
+
+  ["samsung a54", "¿hay alguna a 200 mil?", "iphone original", "motorola menos de 150 mil"].forEach((t) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "chip";
+    b.textContent = t;
+    b.addEventListener("click", () => ask(t));
+    $("chips").appendChild(b);
+  });
+
+  async function init() {
+    try {
+      const res = await fetch("datos.json", { cache: "no-store" });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const j = await res.json();
+      DATA = j.productos;
+      let cuando = "";
+      try {
+        cuando = new Date(j.actualizado).toLocaleString("es-CO", { timeZone: "America/Bogota", weekday: "short", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
+      } catch (e) {}
+      $("estado").textContent = DATA.length + " pantallas en lista" + (cuando ? " · actualizada " + cuando : "");
+      addBot({ text: "Hola. Pregúntame por una pantalla: escribe la marca y el modelo, o un precio." });
+      ask("samsung a54");
+    } catch (e) {
+      addBot({ text: "No pude cargar la lista de pantallas. Recarga la página; si sigue igual, avisa a quien administra el bot." });
+    }
+  }
+  init();
+</script>
+</body>
+</html>
